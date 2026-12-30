@@ -27,4 +27,5 @@ Software Engineering student at **University of Frontier Technology Bangladesh**
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--1866--3105-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-1866-3105)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--1866--3105-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-1866-3105)
 [![ResearchGate](https://img.shields.io/badge/ResearchGate-Profile-00CCBB?logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Md-Shakib-Patoary-2)
+[![LeetCode Stats](https://leetcard.jacoblin.cool/NC_Shakib_99?theme=dark&font=Karma&ext=contest)](https://leetcode.com/u/NC_Shakib_99/)
 ---
